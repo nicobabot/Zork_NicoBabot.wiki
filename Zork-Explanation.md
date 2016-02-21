@@ -6,7 +6,7 @@ The user will have difficulties like having to pass a wall, open doors with keys
 The family three controls the city and may have the key to unlock the doors that are next to his house.
 If the user die against the thugs will appear in the hospital without all the items.
 ## _Game map_
-![](https://photos.google.com/search/_tra_/photo/AF1QipMZly7C6fzQW46dELyvogM07dAjqq6T14CVN4KZ)
+![](https://lh3.googleusercontent.com/dQITxtAV1Nml7R3tNjISAXsVjP7Db1KuICo957_WmvB-Uz75STNN7XBVUVp42P062tCws2AfiLgozOQEwYxAtDDPm9_qllolgh2UWKQpCs10boO0nV0j_iXFguZkbLojKEoln-fWEeLggsNWxY4TeUoPZbxbaq4csy4aNIzgA5nSYzQwVW0zet-9EKLsvGloH6HMI2tWXOvfgWMo0cSd6VIbi4w3_gNHS2MmNnAHG_iLTvNmYo9oWPU5vmWp5_Gr30Q9-g9Q-yct9VS_WW6Xz-J7AKgMGKPMfZKyW-2ORyZ8ioxGDW7wWmNNglsVXIZ1l6mDx6vXgazc9MzQ1gf4MUDiXldlrQvRqpaBRUY7HbCrm5ne7qpHUsOcUq-371TJlBEnsxgQmrz4GblgLLEB8F5dThNgsZvFD3KnJVHsfvz-vg1YHpxsi292V7LSRzXf5lLcuP91KM5s5gdphNiXEAug_BnCSn_LnOd__0XpNd_k9HSYdDFONtIIF6wQH2FCIsIqS7yuXqo9FzP6Boa3zc2EYD6xCXHvv_Gd-tGRXrLJ0kGgwvbWHx7htwcESsgGhDU=w1274-h955-no)
 ## _Items_
 Ladders to pass the wall.
 Money to buy the ticket on the cinema to know information about house 3.
