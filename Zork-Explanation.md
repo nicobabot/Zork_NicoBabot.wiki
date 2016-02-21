@@ -5,7 +5,7 @@ The boy must go around the city to know information about it to finally arrive a
 The user will have difficulties like having to pass a wall, open doors with keys that are hidden, choosing the right way, also he have to take care of the thugs.
 The family three controls the city and may have the key to unlock the doors that are next to his house.
 If the user die against the thugs will appear in the hospital without all the items.
-_## Items_
+## _Items_
 Ladders to pass the wall.
 Money to buy the ticket on the cinema to know information about house 3.
 A map (the special feature).
